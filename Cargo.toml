@@ -72,7 +72,7 @@ dotenvy = "0.15"
 # at runtime from each project's GraphQL schema, so sqlx's compile-time query
 # checking does not apply. Rationale in the task plan §4.1.
 tokio-postgres = { version = "0.7", features = ["with-chrono-0_4", "with-serde_json-1"] }
-deadpool-postgres = "0.14"
+deadpool-postgres = "0.15"
 
 graphql-parser = "0.4"
 regex = "1"
